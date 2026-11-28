@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta
+    name="description"
+    content="Información sobre adopción responsable y ayuda animal en La Plata."
+  >
+  <title>Huellas | Adopción responsable</title>
+
+  <!-- Tipografía: Nunito (Visual)-->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Enlace p/ Saltar Navegación -->
+
+  <a class="enlace-saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ORGANISMO: HEADER -->
+
+  <header class="encabezado-sitio">
+    <div class="contenedor encabezado-sitio__interior">
+      <a class="marca" href="#inicio" aria-label="Huellas, inicio">
+
+        <!-- COLOR DESTACADO .marca -->
+
+        <svg
+          class="marca__icono icono"
+          viewBox="0 0 32 32"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <ellipse cx="16" cy="21" rx="7" ry="5.5" fill="currentColor"></ellipse>
+          <ellipse cx="7.5" cy="12.5" rx="3.2" ry="4" transform="rotate(-25 7.5 12.5)" fill="currentColor"></ellipse>
+          <ellipse cx="14.5" cy="8.5" rx="3.2" ry="4" transform="rotate(-8 14.5 8.5)" fill="currentColor"></ellipse>
+          <ellipse cx="21.5" cy="9" rx="3.2" ry="4" transform="rotate(12 21.5 9)" fill="currentColor"></ellipse>
+          <ellipse cx="26" cy="14" rx="3.2" ry="4" transform="rotate(28 26 14)" fill="currentColor"></ellipse>
+        </svg>
+        <span>Huellas</span>
+      </a>
+
+      <!-- Boton Menu Mobile -->
+
+      <button
+        class="boton-menu"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navegacion"
+        aria-label="Abrir menú"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navegacion" id="navegacion" aria-label="Navegación principal">
+        <a href="#problema">La problemática</a>
+        <a href="#adopcion">Adopción</a>
+        <a href="#organizaciones">Organizaciones</a>
+        <a href="#ayudar">Cómo ayudar</a>
+        <a href="#consejos">Consejos</a>
+        <a href="#sistema">Sistema de diseño</a>
+      </nav>
+    </div>
+
+  </header>
+
+  <main id="contenido">
+
+    <!-- ORGANISMO: Hero // MAIN PRESENTATION -->
+
+    <section class="seccion-hero" id="inicio">
+      <div class="contenedor seccion-hero__grilla">
+        <div class="seccion-hero__contenido">
+          <p class="etiqueta">Adopción responsable · La Plata</p>
+          <h1>Cada vida merece <span>una oportunidad.</span></h1>
+          <p class="bajada">
+            Conocer, acompañar y ayudar también puede cambiar una historia.
+            Encontrá información para acercarte a la adopción responsable y
+            colaborar con quienes rescatan animales.
+          </p>
+
+          <div class="seccion-hero__acciones">
+            <a class="boton boton--accion boton-primario" href="#adopcion">
+              Conocer la adopción
+            </a>
+            <a class="boton boton--secundario boton-secundario enlace" href="#ayudar">
+              Ver cómo ayudar →
+            </a>
+          </div>
+        </div>
+
+        <div class="seccion-hero__foto">
+
+          <!-- Imagen ilustrativa Perro 0 Hero . -->
+
+          <img
+            class="imagen-contenido"
+            src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=1100&q=85"
+            alt="Perro mirando a cámara, fotografía ilustrativa"
+          >
+          <p class="nota-foto">♥ Un gesto de cuidado puede hacer la diferencia</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANISMO: Sección Problemática -->
+
+    <section class="seccion seccion--superficie seccion-problematica" id="problema">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta">01 · Entender para actuar</p>
+          <h2 class="titulo-seccion">El abandono animal es una problemática colectiva.</h2>
+          <p class="texto-base">
+            Detrás de cada animal en situación de calle puede haber una historia
+            de abandono, falta de cuidados o pérdida. La respuesta necesita
+            compromiso sostenido: adoptar responsablemente, prevenir y acompañar
+            el trabajo de las organizaciones.
+          </p>
+        </div>
+
+        <!-- MOLÉCULAS: Tarjetas Informativas -->
+
+        <div class="grilla-tres">
+          <article class="tarjeta-informativa">
+            <b>01</b>
+            <h3>Informarse</h3>
+            <p class="texto-base">
+              Conocer las necesidades de un animal antes de sumar una adopción
+              a la familia.
+            </p>
+          </article>
+
+          <article class="tarjeta-informativa">
+            <b>02</b>
+            <h3>Comprometerse</h3>
+            <p class="texto-base">
+              Sostener una mascota exige constancia diaria, gastos médicos
+              habituales y acompañamiento a largo plazo.
+            </p>
+          </article>
+
+          <article class="tarjeta-informativa">
+            <b>03</b>
+            <h3>Acompañar</h3>
+            <p class="texto-base">
+              El tránsito, la difusión y la colaboración ayudan a sostener las
+              tareas de rescate.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANISMO: Orientación sobre Adopción -->
+
+    <section class="seccion seccion-adopcion" id="adopcion">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta">02 · Una decisión para toda la vida</p>
+          <h2 class="titulo-seccion">Adoptar es mucho más que abrir la puerta.</h2>
+          <p class="texto-base">
+            Cada etapa del proceso merece atención: pensá qué necesita el
+            animal, dialogá con el grupo rescatista y prepará su llegada con
+            calma.
+          </p>
+        </div>
+
+        <!-- MOLÉCULAS: Tarjetas de Orientación -->
+
+        <div class="grilla-tarjetas">
+          <article class="tarjeta-adopcion">
+            <div class="tarjeta-adopcion__interior">
+
+              <!-- Imagen ilustrativa PERRO 1  -->
+
+              <img
+                class="imagen-contenido"
+                src="https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=800&q=85"
+                alt="Perro Golden al aire libre, fotografía ilustrativa"
+              >
+              <div class="tarjeta-adopcion__cuerpo">
+                <span class="etiqueta">Primera etapa</span>
+                <h3>Tiempo, espacio y rutina</h3>
+                <p class="texto-base">
+                  Repasá tus horarios, el lugar disponible y el acuerdo de
+                  quienes viven en casa.
+                </p>
+                <small>Foto ilustrativa</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-adopcion">
+            <div class="tarjeta-adopcion__interior">
+
+              <!-- Imagen ilustrativa GATO -->
+
+              <img
+                class="imagen-contenido"
+                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=800&q=85"
+                alt="Gato mirando con atención, fotografía ilustrativa"
+              >
+              <div class="tarjeta-adopcion__cuerpo">
+                <span class="etiqueta">Durante el proceso</span>
+                <h3>Consultá a la organización</h3>
+                <p class="texto-base">
+                  Preguntá por el carácter del animal, sus cuidados actuales y
+                  los requisitos del seguimiento.
+                </p>
+                <small>Foto ilustrativa</small>
+              </div>
+            </div>
+          </article>
+
+          <article class="tarjeta-adopcion">
+            <div class="tarjeta-adopcion__interior">
+
+              <!-- Imagen Ilustrativa PERRO 2  -->
+
+              <img
+                class="imagen-contenido"
+                src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=85"
+                alt="Perro siendo acariciado, fotografía ilustrativa"
+              >
+              <div class="tarjeta-adopcion__cuerpo">
+                <span class="etiqueta">Después de adoptar</span>
+                <h3>Acompañá la adaptación</h3>
+                <p class="texto-base">
+                  Un entorno seguro, paciencia y controles veterinarios ayudan
+                  a construir el vínculo.
+                </p>
+                <small>Foto ilustrativa</small>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="nota">
+          Las imágenes son ilustrativas: no representan animales disponibles
+          para adopción ni casos gestionados por Huellas.
+        </p>
+      </div>
+    </section>
+
+    <!-- ORGANISMO: Referencias Externas -->
+
+    <section class="seccion seccion--crema seccion-organizaciones" id="organizaciones">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta">03 · Redes de cuidado</p>
+          <h2 class="titulo-seccion">Acercate a organizaciones de La Plata.</h2>
+          <p class="texto-base">
+            Son referencias para conocer iniciativas y canales externos.
+            Verificá en sus redes oficiales que la información y las
+            necesidades sigan vigentes.
+          </p>
+        </div>
+
+        <!-- MOLÉCULAS: Tarjetas de Organizaciones -->
+
+        <div class="grilla-organizaciones">
+          <article class="tarjeta-organizacion">
+            <span class="icono" aria-hidden="true">♥</span>
+            <div>
+              <h3>Rescatando Narices Frías</h3>
+              <p class="texto-base">Proyecto de rescate y cuidado animal.</p>
+              <a
+                class="enlace"
+                href="https://rescatandonaricesfrias.ong/pages/frontend/inicio.php"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Visitar sitio ↗</a>
+            </div>
+          </article>
+
+          <article class="tarjeta-organizacion">
+            <span class="icono" aria-hidden="true">♥</span>
+            <div>
+              <h3>Refugio Perruno La Plata</h3>
+              <p class="texto-base">
+                Espacio de difusión y acompañamiento de perros que necesitan
+                una familia.
+              </p>
+              <a
+                class="enlace"
+                href="https://sites.google.com/view/refugioperrunolaplata/p%C3%A1gina-principal"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Visitar sitio ↗</a>
+            </div>
+          </article>
+
+          <article class="tarjeta-organizacion">
+            <span class="icono" aria-hidden="true">♥</span>
+            <div>
+              <h3>Encontrá un Amigo · A.P.A.</h3>
+              <p class="texto-base">Iniciativa de adopción y protección animal.</p>
+              <a
+                class="enlace"
+                href="https://www.adoptdont.shop/o/559270/encontr-un-amigo"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Conocer iniciativa ↗</a>
+            </div>
+          </article>
+
+          <article class="tarjeta-organizacion">
+            <span class="icono" aria-hidden="true">♥</span>
+            <div>
+              <h3>Rescatistas La Plata</h3>
+              <p class="texto-base">Canal de difusión de rescates y necesidades de colaboración.</p>
+              <a
+                class="enlace"
+                href="https://www.instagram.com/rescatistaslp/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Ver Instagram ↗</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="nota">
+          Huellas no representa a estas organizaciones ni administra sus
+          procesos. Los enlaces son externos y deben revisarse antes de publicar.
+        </p>
+      </div>
+    </section>
+
+    <!-- ORGANISMO: Alternativas para Colaborar -->
+
+    <section class="seccion seccion-como-ayudar" id="ayudar">
+      <div class="contenedor como-ayudar__grilla">
+        <div class="encabezado-seccion">
+          <p class="etiqueta">04 · Hay muchas formas de ayudar</p>
+          <h2 class="titulo-seccion">No hace falta poder hacer todo. Empezá por algo.</h2>
+          <p class="texto-base">
+            Además de adoptar, existen acciones cotidianas que pueden acompañar
+            a quienes trabajan por el bienestar animal.
+          </p>
+        </div>
+
+        <!-- MOLÉCULAS: Items de Ayuda -->
+
+        <div class="lista-ayuda">
+          <article class="item-ayuda">
+            <b>01</b>
+            <div>
+              <h3>Ofrecer tránsito</h3>
+              <p class="texto-base">
+                Brindar un hogar temporal cuando una organización necesita
+                un espacio de recuperación.
+              </p>
+            </div>
+          </article>
+
+          <article class="item-ayuda">
+            <b>02</b>
+            <div>
+              <h3>Colaborar con recursos</h3>
+              <p class="texto-base">
+                Consultar qué alimentos, insumos o aportes necesita cada grupo
+                en ese momento.
+              </p>
+            </div>
+          </article>
+
+          <article class="item-ayuda">
+            <b>03</b>
+            <div>
+              <h3>Compartir información</h3>
+              <p class="texto-base">
+                Difundir publicaciones originales y mantener visible la
+                búsqueda de hogares o ayuda.
+              </p>
+            </div>
+          </article>
+
+          <article class="item-ayuda">
+            <b>04</b>
+            <div>
+              <h3>Cuidar y prevenir</h3>
+              <p class="texto-base">
+                Identificar, castrar y brindar atención veterinaria responsable
+                también es prevención.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ORGANISMO: Consejos (Tenencia responsable) -->
+    <section
+      class="seccion seccion--consejos consejos-adopcion"
+      id="consejos"
+      aria-labelledby="consejos-titulo"
+    >
+      <div class="contenedor consejos__grilla">
+        <div class="consejos__intro">
+          <p class="etiqueta">Cuidar es un compromiso</p>
+          <h2 class="titulo-seccion" id="consejos-titulo">
+            La tenencia responsable empieza antes de adoptar.
+          </h2>
+          <p class="texto-base">
+            Preparar el hogar y tomar decisiones conscientes protege tanto al
+            animal como a la convivencia diaria desde el primer día.
+          </p>
+        </div>
+
+        <!-- MOLÉCULAS: Tarjetas de consejos -->
+
+        <div class="lista-consejos">
+          <article class="item-consejo">
+            <span class="item-consejo__marca" aria-hidden="true">✓</span>
+            <div>
+              <h3>Planificá los cuidados</h3>
+              <p class="texto-base">Considerá alimentación, salud, espacio y tiempo disponible.</p>
+            </div>
+          </article>
+
+          <article class="item-consejo">
+            <span class="item-consejo__marca" aria-hidden="true">✓</span>
+            <div>
+              <h3>Elegí con responsabilidad</h3>
+              <p class="texto-base">La adopción debe responder a una decisión informada y sostenida.</p>
+            </div>
+          </article>
+
+          <article class="item-consejo">
+            <span class="item-consejo__marca" aria-hidden="true">✓</span>
+            <div>
+              <h3>Buscá orientación confiable</h3>
+              <p class="texto-base">Consultá profesionales veterinarios y organizaciones responsables.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cierre // LLamado a conocer recursos (Organizaciones) -->
+
+    <section class="cierre">
+      <div class="contenedor cierre__interior">
+        <h2 class="titulo-seccion">Una comunidad informada puede transformar muchas historias.</h2>
+        <a class="boton boton--claro boton-secundario" href="#organizaciones">
+          Conocer organizaciones
+        </a>
+      </div>
+    </section>
+
+    <!-- DOCUMENTACIÓN INTEGRADA DEL SISTEMA -->
+
+    <section class="seccion sistema" id="sistema">
+      <div class="contenedor">
+        <div class="encabezado-seccion">
+          <p class="etiqueta">Documentación · Diseño y desarrollo</p>
+          <h2 class="titulo-seccion">Sistema de diseño de Huellas.</h2>
+          <p class="texto-base">
+            Documentación de las decisiones de identidad, estructura y
+            componentes utilizadas para construir el sitio.
+          </p>
+        </div>
+
+        <article class="bloque-doc">
+          <h3>1. Descripción del caso</h3>
+          <p class="texto-base">
+            <strong>Huellas</strong> es una propuesta de sitio informativo sobre
+            abandono animal, adopción responsable y formas de colaboración con
+            organizaciones de protección animal de La Plata. No es un refugio ni
+            una organización real: es una plataforma académica de orientación y
+            acceso a información externa.
+          </p>
+          <p class="texto-base">
+            <strong>Público destinatario:</strong> personas de La Plata
+            interesadas en adoptar, ofrecer tránsito, colaborar o informarse
+            sobre el cuidado animal.
+          </p>
+          <p class="texto-base">
+            <strong>Objetivo:</strong> informar y orientar, promover prácticas
+            responsables y conectar a las personas con organizaciones y canales
+            externos. El sitio no recibe donaciones ni gestiona adopciones.
+          </p>
+          <p class="texto-base">
+            <strong>Contenidos:</strong> problemática, pautas para adoptar,
+            organizaciones, acciones de ayuda y documentación del sistema visual.
+          </p>
+        </article>
+
+        <article class="bloque-doc">
+          <h3>2. Relación con el análisis de Mercado Libre</h3>
+          <p class="texto-base">
+            En el análisis de la interfaz de búsqueda de notebooks de Mercado
+            Libre se observaron el encabezado y buscador, los filtros laterales
+            y la grilla de resultados. También se reconocieron componentes que
+            se repiten, como tarjetas de productos, etiquetas, precios,
+            imágenes y controles.
+          </p>
+          <p class="texto-base">
+            Ese análisis permitió reconocer una organización por niveles:
+            elementos pequeños que se combinan en componentes más complejos
+            y forman regiones completas de la interfaz. En Huellas se retoma
+            esa lógica modular mediante botones, etiquetas y enlaces; tarjetas
+            informativas; y secciones completas con encabezados y grillas.
+          </p>
+          <p class="texto-base">
+            La propuesta no reproduce la estética comercial ni los filtros de
+            Mercado Libre. Retoma la claridad de la jerarquía de información,
+            la repetición consistente de componentes y la organización visual.
+          </p>
+        </article>
+
+        <article class="bloque-doc">
+          <h3>3. Variables visuales</h3>
+
+          <h4>Paleta cromática</h4>
+          <div class="paleta">
+            <div>
+              <i class="muestra muestra--primario"></i>
+              <span><b>Primario</b><code>--color-primario · #5B2A4A</code></span>
+            </div>
+            <div>
+              <i class="muestra muestra--accion"></i>
+              <span><b>Acción</b><code>--color-accion · #F4A582</code></span>
+            </div>
+            <div>
+              <i class="muestra muestra--superficie"></i>
+              <span><b>Superficie</b><code>--color-superficie · #EBCDD5</code></span>
+            </div>
+            <div>
+              <i class="muestra muestra--destacado"></i>
+              <span>
+                <b>Secundario / destacado</b>
+                <code>--color-secundario · #E8A33D</code>
+                <code>--color-destacado (alias)</code>
+              </span>
+            </div>
+            <div>
+              <i class="muestra muestra--fondo"></i>
+              <span><b>Fondo</b><code>--color-fondo · #FFF1E6</code></span>
+            </div>
+            <div>
+              <i class="muestra muestra--texto"></i>
+              <span><b>Texto</b><code>--color-texto · #1A1A18</code></span>
+            </div>
+            <div>
+              <i class="muestra muestra--suave"></i>
+              <span><b>Texto secundario</b><code>--color-texto-suave · #394653</code></span>
+            </div>
+            <div>
+              <i class="muestra muestra--inverso"></i>
+              <span><b>Texto inverso</b><code>--color-texto-inverso · #FFF1E6</code></span>
+            </div>
+          </div>
+
+          <h4>Escala tipográfica</h4>
+          <div class="escala-tipo">
+            <div>
+              <strong class="tipo-display">Aa</strong>
+              <span><b>Display</b><code>--tipo-display · 2.5rem</code></span>
+            </div>
+            <div>
+              <strong class="tipo-grande">Aa</strong>
+              <span><b>Grande</b><code>--tipo-grande · 1.5rem</code></span>
+            </div>
+            <div>
+              <strong class="tipo-base">Aa</strong>
+              <span><b>Base</b><code>--tipo-base · 1rem</code></span>
+            </div>
+            <div>
+              <strong class="tipo-pequeno">Aa</strong>
+              <span><b>Pequeño</b><code>--tipo-pequeno · .875rem</code></span>
+            </div>
+          </div>
+          <p class="texto-base">
+            Familia tipográfica: Nunito, con Arial como alternativa de sistema.
+            El título principal aumenta de forma fluida mediante
+            <code>clamp()</code>.
+          </p>
+
+          <h4>Escala de espaciado</h4>
+          <div class="escala-espaciado">
+            <div><i class="espacio-xs"></i><b>XS</b><code>--espacio-xs · .25rem</code></div>
+            <div><i class="espacio-sm"></i><b>SM</b><code>--espacio-sm · .5rem</code></div>
+            <div><i class="espacio-md"></i><b>MD</b><code>--espacio-md · 1rem</code></div>
+            <div><i class="espacio-lg"></i><b>LG</b><code>--espacio-lg · 1.5rem</code></div>
+            <div><i class="espacio-xl"></i><b>XL</b><code>--espacio-xl · 2rem</code></div>
+            <div><i class="espacio-2xl"></i><b>2XL</b><code>--espacio-2xl · 3rem</code></div>
+          </div>
+        </article>
+
+        <article class="bloque-doc">
+          <h3>4. Inventario de componentes</h3>
+          <p class="texto-base">
+            La nomenclatura utiliza nombres semánticos en español para
+            identificar los componentes documentados, manteniendo asi una
+            concordancia directa entre el sistema de diseño y las clases
+            del código. A su vez facilita el entendimiento mismo de la pagina. 
+          </p>
+
+          <div class="niveles-componentes">
+            <article>
+              <span class="nivel">Átomos</span>
+              <h4>Elementos básicos</h4>
+              <div class="muestra-atomo">
+                <a class="boton boton--accion boton-primario" href="#inicio">.boton-primario</a>
+                <a class="boton boton--secundario boton-secundario" href="#ayudar">.boton-secundario</a>
+                <span class="etiqueta etiqueta--insignia">.etiqueta</span>
+                <span class="huella" aria-hidden="true">♥</span>
+              </div>
+              <ul>
+                <li><code>.boton-primario</code></li>
+                <li><code>.boton-secundario</code></li>
+                <li><code>.enlace</code></li>
+                <li><code>.icono</code></li>
+                <li><code>.titulo-seccion</code></li>
+                <li><code>.texto-base</code></li>
+                <li><code>.etiqueta</code></li>
+                <li><code>.imagen-contenido</code></li>
+              </ul>
+            </article>
+
+            <article>
+              <span class="nivel">Moléculas</span>
+              <h4>Conjuntos reutilizables</h4>
+              <div class="muestra-molecula">
+                <span aria-hidden="true">♥</span>
+                <div>
+                  <b>Una vida, una oportunidad</b>
+                  <small>Texto breve de una tarjeta.</small>
+                </div>
+              </div>
+              <ul>
+                <li><code>.tarjeta-informativa</code></li>
+                <li><code>.tarjeta-adopcion</code></li>
+                <li><code>.tarjeta-organizacion</code></li>
+                <li><code>.item-ayuda</code></li>
+                <li><code>.item-consejo</code></li>
+                <li><code>.encabezado-seccion</code></li>
+              </ul>
+            </article>
+
+            <article>
+              <span class="nivel">Organismos</span>
+              <h4>Secciones completas</h4>
+              <div class="muestra-organismo">
+                <b>HUELLAS</b>
+                <span>Problemática · Adopción · Cómo ayudar</span>
+              </div>
+              <ul>
+                <li><code>.encabezado-sitio</code></li>
+                <li><code>.seccion-hero</code></li>
+                <li><code>.seccion-problematica</code></li>
+                <li><code>.seccion-adopcion</code></li>
+                <li><code>.seccion-organizaciones</code></li>
+                <li><code>.seccion-como-ayudar</code></li>
+                <li><code>.consejos-adopcion</code></li>
+                <li><code>.pie-pagina</code></li>
+              </ul>
+            </article>
+          </div>
+        </article>
+
+        <article class="bloque-doc">
+          <h3>5. Estructura de layout</h3>
+          <p class="texto-base">
+            La grilla principal utiliza CSS Grid con un enfoque mobile-first:
+            4 columnas desde 375 px, 8 columnas desde 768 px y 12 columnas
+            desde 1280 px. Los márgenes y la separación entre columnas se
+            ajustan con variables del sistema.
+          </p>
+          <p class="texto-base">
+            En escritorio, el encabezado y el pie ocupan el ancho del
+            contenedor. El hero se distribuye en dos áreas de 6 columnas;
+            las secciones informativas ocupan las 12 columnas; las tarjetas de
+            problemática y adopción se disponen en 3 columnas y las de
+            organizaciones en 4.
+          </p>
+          <p class="texto-base">
+            Las secciones de cómo ayudar y de consejos utilizan una distribución
+            en dos columnas en pantallas amplias (introducción a la izquierda e
+            ítems o tarjetas a la derecha, con los 4 ítems de ayuda en grilla
+            de 2x2) y se apilan en una sola columna en móvil.
+          </p>
+          <p class="texto-base">
+            <strong>Observaciones del sistema:</strong> mantener una jerarquía
+            clara; asegurar contraste alto; repetir estilos de botones y
+            tarjetas; y evitar desbordes o columnas demasiado estrechas en
+            móvil.
+          </p>
+        </article>
+
+        <article class="bloque-doc">
+          <h3>6. Decisiones técnicas</h3>
+          <p class="texto-base">
+            La estructura general se organiza con CSS Grid para distribuir
+            las secciones y las grillas de tarjetas, reservando Flexbox para
+            composiciones internas como la navegación y los grupos de botones.
+          </p>
+          <p class="texto-base">
+            Se implementó una container query en el componente
+            <code>.tarjeta-adopcion</code> mediante
+            <code>container-type: inline-size</code>, modificando la
+            disposición de <code>.tarjeta-adopcion__interior</code> según el
+            espacio disponible del propio componente.
+          </p>
+          <p class="texto-base">
+            Para evitar que la información resultara confusa, se dividió el
+            recorrido en bloques temáticos con componentes reutilizables y
+            avisos visibles sobre el carácter ilustrativo de las imágenes y los
+            enlaces externos.
+          </p>
+          <p class="texto-base">
+            También se priorizó mantener un peso liviano en los recursos y no
+            sobrecargar la página con imágenes innecesarias para favorecer una
+            carga rápida, especialmente en conexiones móviles.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- ORGANISMO: FOOTER -->
+  <footer class="pie-pagina">
+    <div class="contenedor pie-pagina__interior">
+      <a class="marca marca--pie" href="#inicio">Huellas</a>
+      <p class="texto-base">Proyecto académico informativo sobre adopción responsable y cuidado animal.</p>
+      <a class="enlace" href="#sistema">Documentación del sistema</a>
+    </div>
+
+    <div class="contenedor pie-pagina__nota">
+      <p class="texto-base">
+        Huellas es una propuesta académica. No es un refugio, no recibe
+        donaciones y no gestiona adopciones. Los enlaces dirigen a sitios externos.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
